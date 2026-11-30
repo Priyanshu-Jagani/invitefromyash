@@ -1,6 +1,6 @@
-# Invitation from Yash
+# ભોયરેશ્વર રામામંડળ
 
-Edit the sample date, time, venue, and RSVP line in `index.html` before sharing the invitation. Update the `datetime` attribute along with the visible date.
+The Gujarati invitation, schedule, and contact details are in `index.html`. The responsive layout and CSS animations are in `style.css`. Update the `datetime` attributes alongside any visible schedule changes.
 
 From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1` to serve the card locally.
 
